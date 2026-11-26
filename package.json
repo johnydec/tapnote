@@ -1,0 +1,35 @@
+{
+  "name": "tapnote",
+  "version": "0.1.0",
+  "description": "Preview localhost on your phone and send element-level feedback straight to your AI coding agent.",
+  "type": "module",
+  "bin": {
+    "tapnote": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "localhost",
+    "mobile",
+    "preview",
+    "feedback",
+    "mcp",
+    "ai-agent",
+    "claude-code",
+    "cursor"
+  ],
+  "author": "johnydec",
+  "license": "MIT",
+  "homepage": "https://github.com/johnydec/tapnote#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/johnydec/tapnote.git"
+  },
+  "bugs": {
+    "url": "https://github.com/johnydec/tapnote/issues"
+  }
+}

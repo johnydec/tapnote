@@ -1,0 +1,30 @@
+{
+  "name": "tapnote",
+  "owner": {
+    "name": "johnydec"
+  },
+  "metadata": {
+    "description": "Send UI feedback from a real phone straight to Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "tapnote",
+      "version": "0.1.0",
+      "description": "Fix UI feedback sent from a real phone: Tapnote hands Claude the tapped element, its styles and your note.",
+      "author": {
+        "name": "johnydec"
+      },
+      "homepage": "https://github.com/johnydec/tapnote",
+      "repository": "https://github.com/johnydec/tapnote",
+      "license": "MIT",
+      "keywords": [
+        "mobile",
+        "preview",
+        "feedback",
+        "localhost",
+        "mcp"
+      ],
+      "source": "./plugin"
+    }
+  ]
+}
