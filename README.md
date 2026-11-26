@@ -2,6 +2,8 @@
 
 Preview your local dev server on a real phone, tap the element that looks wrong, and send the note straight to your AI coding agent.
 
+**[johnydec.github.io/tapnote](https://johnydec.github.io/tapnote/)**
+
 One command, no app to install on the phone, no account, nothing hosted. Works with any framework because it sits in front of your dev server as a proxy.
 
 ```
